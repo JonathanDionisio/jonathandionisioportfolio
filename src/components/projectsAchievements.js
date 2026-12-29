@@ -177,6 +177,49 @@ function getWebProjectsData() {
 function getGameProjectsData() {
   return [
     {
+      name: 'Not A Parasite',
+      description: 'Not a Parasite is an experimental multiplayer card game developed as part of my exploration into web-based game development using Unity. This project allowed me to test and expand my knowledge of web game development, online functionalities, and multiplayer capabilities while also putting my 2D pixel art skills into practice. Using Aseprite, I personally created the game card designs and house environment, giving me an opportunity to explore asset creation and visual design alongside game development. The game centers around teamwork, deduction, and deception, where players must work together to identify and eliminate all the parasites hiding within a household while protecting its human residents. Through card-based mechanics, players must uncover the identities of these mysterious entities and distinguish humans from parasites. To add another layer of challenge, the online multiplayer mode allows one player to secretly take on the role of a parasite, working against the group by concealing their identity and deceiving the other players. Ultimately, Not a Parasite served as both a creative and technical experiment, allowing me to explore multiplayer game design, browser-based gaming, and 2D pixel art asset development.',
+      images: [
+        'np1.png',
+         'np2.png',
+          'np3.png',
+           'np4.png',
+        // Add your game project images here
+        // Example: 'gameproject1.png', 'gameproject2.png'
+      ],
+      technologies: ['Unity','C#', 'Web-based Game', 'Aesprite', 'Card Game', 'Multiplayer', 'Cooperative Gameplay', 'Ongoing Development'],
+      website: 'https://not-a-parasite.netlify.app/' // Add your game link if available
+    },
+    {
+      name: 'Starburts Blitz',
+      description: 'Starburst Blitz is a single-player spaceship shooter developed as part of my exploration and practice in HTML5-based web game development. Although I already had prior experience with web development, this project served as an opportunity to refresh and reinforce my knowledge of HTML5, JavaScript, and CSS while applying these skills in a game development environment. Based on a game tutorial I followed, I customized and expanded the original concept while creating some of the game visual assets, including the player spaceship and cursor. The gameplay revolves around shooting and destroying waves of colorful, homing spheres while collecting power-ups that enhance the players projectiles and improve their combat capabilities. Players must strategically utilize these upgrades to eliminate enemies, accumulate higher scores, and ultimately beat the high score. Through this project, I was able to revisit my web development fundamentals while gaining further experience in browser-based game development, gameplay customization, and 2D asset creation.',
+      images: [
+        'sp1.png',
+         'sp2.png',
+          'sp3.png',
+           'sp4.png',
+        // Add your game project images here
+        // Example: 'gameproject1.png', 'gameproject2.png'
+      ],
+      technologies: ['Html5', 'JavaScript', 'CSS', 'Web-based Game', '2D Asset Creation', 'Browser Game', 'Single-player Gameplay', 'Power-ups', 'Score-based Gameplay', 'shooter game'],
+      website: 'https://starburtsblitz.vercel.app/' // Add your game link if available
+    },
+    {
+      name: 'Utusan',
+      description: 'Utusan is a Filipino-inspired web-based game that draws inspiration from the nostalgic childhood experience of being asked to run errands, or mautusan, by neighbors and people within the community or barangay. The game recreates familiar experiences such as being sent to a nearby sari-sari store to buy specific items while repeatedly memorizing the requested products and quantities to avoid forgetting anything along the way. Other errands include bringing someones child home or delivering specific items to designated houses or individuals. Players must remember and complete their assigned errands while navigating various obstacles and challenges, such as avoiding stray dogs, bullies, and moving vehicles, as well as finding alternative routes when their usual paths are blocked. Combining 2D and 3D elements, the game explores a mixed-dimensional visual and gameplay experience while allowing me to further practice and strengthen my HTML5, JavaScript, and CSS skills following my previous web game development projects. I also created most of the games visual assets myself, giving me another opportunity to develop my 2D art and asset creation skills. Although Utusan is still under development, I included it in my portfolio to showcase its current progress, technical capabilities, and my ongoing efforts in developing an original game concept inspired by Filipino childhood experiences.',
+      images: [
+        'ut1.png',
+         'ut2.png',
+          'ut3.png',
+           'ut4.png',
+           'ut5.png',
+        // Add your game project images here
+        // Example: 'gameproject1.png', 'gameproject2.png'
+      ],
+      technologies: ['Html5', 'JavaScript', 'CSS', 'Web-based Game', '2D Asset Creation', 'Single-player Gameplay', 'Score-based Gameplay', 'Mixed Dimensional Gameplay', 'Filipino-inspired Game', 'Ongoing Development', 'Ongoing Development'],
+      website: 'https://utusan-seven.vercel.app/' // Add your game link if available
+    },
+    {
       name: 'Memento Amori: Summer Fair',
       description: 'Memento Amori: Summer Fair is a romantic visual novel woven with love, loss, and the fragile threads of memory. Once bound by a promise, two lovers chose to erase each other from their hearts after a tragic accident and a painful farewell. Now strangers beneath the glow of a summer fair, they meet again, unaware of the love they left behind. Yet with every shared smile and fleeting moment, forgotten memories begin to bloom like fireworks across the night sky. As the past slowly returns, they must face a choice: hold onto the memories that once separate them, or let each other fade into oblivion once more. But if love is written by fate, can even forgotten hearts truly stay apart?',
       images: [
@@ -187,9 +230,11 @@ function getGameProjectsData() {
         // Add your game project images here
         // Example: 'gameproject1.png', 'gameproject2.png'
       ],
-      technologies: ['Unity', 'C#', 'Visual Novel'],
+      technologies: ['Unity', 'C#', 'Visual Novel','2D Asset Creation', 'Narrative-driven Gameplay', 'Romantic Storytelling', 'Game Jam Project', 'Itch.io'],
       website: 'https://togebisu.itch.io/memento-amori-summer-fair' // Add your game link if available
-    }
+    },
+    
+
   ];
 }
 
