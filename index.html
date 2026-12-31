@@ -2,17 +2,49 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="TKpfp.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/src/styles/aboutMe.css" />
-    <link rel="stylesheet" href="/src/styles/technicalSkills.css" />
-    <link rel="stylesheet" href="/src/styles/projectsAchievements.css" />
-    <link rel="stylesheet" href="/src/styles/navigation.css" />
-    <title>jonathandionisio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Jonathan Dionisio, game and software developer</title>
+    <meta name="description" content="Portfolio of Jonathan Dionisio, a game and software developer in Manila. Play his games, browse his mobile and web projects, and get in touch." />
+    <meta name="theme-color" content="#e9916a" />
+    <link rel="icon" type="image/png" href="/TKpfp.png" />
+    <script>
+      // Set the theme before first paint so the page never flashes.
+      let t; try { t = localStorage.getItem('theme'); } catch {}
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
   </head>
-  <body>
-    <canvas id="bg"></canvas>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body class="booting">
+    <div id="intro">
+      <div class="mascot"><img src="/TKpfp.png" alt="" /><i></i><i></i></div>
+      <p aria-live="polite"></p>
+      <div class="load"><i></i></div>
+      <button type="button">Skip intro</button>
+    </div>
+    <canvas id="dots" aria-hidden="true"></canvas>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <header id="menubar"></header>
+    <div id="phonebar"><span id="ptime"></span></div>
+    <main id="desktop">
+      <div id="widgets"></div>
+      <div id="home"></div>
+    </main>
+    <div id="windows"></div>
+    <nav id="dock" aria-label="Dock"></nav>
+    <nav id="phonedock" aria-label="Dock"></nav>
+    <div id="cc" class="glass" role="dialog" aria-label="Controls" hidden></div>
+    <div id="spot" class="glass" role="dialog" aria-label="Search" hidden>
+      <input id="spot-in" type="text" placeholder="Search projects, skills and more" aria-label="Search" role="combobox" aria-expanded="true" aria-controls="spot-list" autocomplete="off" />
+      <ul id="spot-list" role="listbox" aria-label="Results"></ul>
+    </div>
+    <div id="tip" hidden></div>
+    <dialog id="lightbox" aria-label="Image viewer">
+      <button class="lb-x" aria-label="Close">×</button>
+      <button class="lb-prev" aria-label="Previous">‹</button>
+      <img src="data:," alt="" />
+      <button class="lb-next" aria-label="Next">›</button>
+      <p></p>
+    </dialog>
+    <noscript><style>#intro { display: none !important; }</style>Jonathan Dionisio is a game and software developer in Manila. Email jonathandionisiooo@gmail.com.</noscript>
+    <script type="module" src="/src/os/main.js"></script>
   </body>
 </html>
