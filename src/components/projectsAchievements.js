@@ -233,6 +233,21 @@ function getGameProjectsData() {
       technologies: ['Unity', 'C#', 'Visual Novel','2D Asset Creation', 'Narrative-driven Gameplay', 'Romantic Storytelling', 'Game Jam Project', 'Itch.io'],
       website: 'https://togebisu.itch.io/memento-amori-summer-fair' // Add your game link if available
     },
+    {
+      name: 'Plop A Seat',
+      description: 'Web App Game Developed for Utilizing a UI Library Plopui. Plop A Seat is a web-based puzzle game that challenges players place characters on a specific requested seat arrangement with a little twist of requested objects like juice boxes, chocolates and pillows. ',
+      images: [
+        'plop1.png',
+         'plop2.png',
+          'plop3.png',
+           'plop4.png',
+           'plop5.png',
+        // Add your game project images here
+        // Example: 'gameproject1.png', 'gameproject2.png'
+      ],
+      technologies: ['Web Development', 'JavaScript', 'CSS', 'HTML', 'Plopui Library', 'Puzzle Game', 'Web-based Game', 'Vite', 'Kid-friendly Gameplay', 'kid-drawn Art Style', 'Interactive Gameplay'],
+      website: 'https://plopaseat.vercel.app/' // Add your game link if available
+    },
     
 
   ];
